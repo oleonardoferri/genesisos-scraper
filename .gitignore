@@ -1,0 +1,13 @@
+cache/
+!third_party/scrapemate/adapters/cache/
+vendor
+bin
+webdata/
+examples/examples-api/map-outputs
+examples/examples-api/**/__pycache__/
+examples/examples-api/**/*.py[cod]
+gmaps-output
+
+# Genesis OS Scraper
+/genesisos-scraper.exe
+/genesisos-scraper
